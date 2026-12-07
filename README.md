@@ -1,4 +1,4 @@
-hey, i'm ruben. i make software i want to use.
+hey, i'm ruben. here's what i'm working on:
 
 - [post.fast](https://post.fast): run your social media from claude, chatgpt or codex
 - [maccimo](https://maccimo.com): native mac apps for dictation, meetings, notes and screen recording. $9.99, once
